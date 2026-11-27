@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+body {
+  background-color: #f4f8fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/*!@note confiugrações main e logo*/
+/** Configuração main */
+
+main {
+  height: 100%;
+  width: 700px;
+  background-color: white;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+/** Configuração logo */
+.main__login {
+  height: 80px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.fa-hexagon {
+  color: #3d84eb;
+  font-size: 30px;
+}
+
+.main__login--name {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.main__login--title {
+  font-size: 25px;
+  font-weight: bolder;
+  margin-bottom: 15px;
+}
+
+/*!@note Configurações gerais do formulário */
+.register--form {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.register-form__group {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.register-form__group--full {
+  grid-column: span 2;
+}
+
+input,
+.register-form__select {
+  height: 50px;
+  border-radius: 10px;
+  padding-left: 10px;
+  border: 2px solid #e6e7e9;
+}
+
+label {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.inscription--option:has(input[type="radio"]:checked) {
+  border: 2px solid #758b9f;
+  background-color: #e5f2ff;
+  transition-duration: 200ms;
+}
+
+.register-form__input:focus,
+.register-form__select:focus {
+  outline: none;
+  border-color: #07f;
+}
+
+.main__login--form {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.inscription--option {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  border: 2px solid #e6e7e9;
+  border-radius: 10px;
+  gap: 15px;
+  padding-left: 15px;
+}
+
+.inscription--price {
+  color: #909194;
+  font-size: 12px;
+}
+
+.inscription--price--discount--info {
+  font-size: 10px;
+  font-weight: bold;
+  color: #47735a;
+  padding: 6px;
+  background-color: #cff4e3;
+  border-radius: 10px;
+  margin-left: 100px;
+}
+
+.register-form__group--checkbox {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+button {
+  height: 50px;
+  background-color: #0c3c8e;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ccddf5;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  position: relative;
+  align-self: center;
+}
+
+button:hover {
+  background-color: #031129;
+  transition-duration: 500ms;
+}

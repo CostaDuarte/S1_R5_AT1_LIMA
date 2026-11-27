@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulário Lima</title>
+
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+      integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <main>
+      <div class="main__login">
+        <i class="fa-solid fa-hexagon"></i>
+        <p class="main__login--name">SaaSify</p>
+      </div>
+      <p class="main__login--title">Crie sua conta e finalize a compra</p>
+      <p class="main__login--form register-form__group--full">
+        1. Informações da conta
+      </p>
+
+      <form class="register--form" action="/Compra" method="POST">
+        <div class="register-form__group">
+          <label for="nome" class="register-form__label">Nome Completo</label>
+          <input
+            type="text"
+            id="nome"
+            name="nome"
+            class="register-form__input"
+            placeholder="Ex: Jonh Doe"
+            required
+          />
+        </div>
+        <div class="register-form__group">
+          <label for="email" class="register-form__label">E-mail</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            class="register-form__input"
+            placeholder="john.doe@email.com"
+            required
+          />
+        </div>
+        <div class="register-form__group register-form__group--full">
+          <label for="senha" class="register-form__label">Senha</label>
+          <input
+            type="password"
+            id="senha"
+            name="senha"
+            class="register-form__input"
+            placeholder="Mínimo 8 caracteres"
+            required
+          />
+        </div>
+        <div class="inscription--option">
+          <input
+            type="radio"
+            name="inscricao"
+            id="mensal"
+            value="mensal"
+            class="register-form__group"
+          />
+          <label for="mensal"
+            ><p class="inscription--info">Mensal</p>
+            <p class="inscription--price">$29/Mês</p>
+          </label>
+        </div>
+        <div class="inscription--option">
+          <input
+            type="radio"
+            name="inscricao"
+            id="anual"
+            value="anual"
+            class="register-form__group"
+          />
+          <label for="anual"
+            ><p class="inscription--info">Anual</p>
+            <p class="inscription--price">$24/Mês</p>
+          </label>
+          <p class="inscription--price--discount--info">Salve 20%</p>
+        </div>
+        <p class="main__login--form register-form__group--full">
+          2. informações do pagamento
+        </p>
+        <div class="register-form__group register-form__group--full">
+          <label for="cartao">Número do cartão:</label>
+          <input
+            type="cartao"
+            name="cartao"
+            id="cartao"
+            class="register-form__input"
+            placeholder="1234-5678-9876-4321"
+            required
+          />
+        </div>
+        <div class="register-form__group">
+          <label for="data">Data de Aniversário</label>
+          <input
+            type="date"
+            name="data"
+            id="dat"
+            required
+            class="register-form__input"
+          />
+        </div>
+        <div class="register-form__group">
+          <label for="cvc" class="register-form__label">CVC</label>
+          <input
+            type="text"
+            id="cvc"
+            name="cvc"
+            class="register-form__input"
+            placeholder="123"
+            required
+          />
+        </div>
+        <p class="main__login--form register-form__group--full">
+          3. Endereço de Cobrança
+        </p>
+        <div class="register-form__group">
+          <label for="rua" class="register-form__label">Endereço</label>
+          <input
+            type="text"
+            id="rua"
+            name="rua"
+            class="register-form__input"
+            placeholder="123, Rua da Amizade"
+            required
+          />
+        </div>
+        <div class="register-form__group">
+          <label for="rua" class="register-form__label">Cidade</label>
+          <input
+            type="text"
+            id="cidade"
+            name="cidade"
+            class="register-form__input"
+            placeholder="Nova Odessa"
+            required
+          />
+        </div>
+        <div class="register-form__group">
+          <label for="cep" class="register-form__label">Cep</label>
+          <input
+            type="text"
+            id="cep"
+            name="cep"
+            class="register-form__input"
+            placeholder="Nova Odessa"
+            required
+          />
+        </div>
+        <div class="register-form__group">
+          <label for="estado" class="register-form__label">País</label>
+          <select id="estado" name="estado" class="register-form__select">
+            <option value="1">Brasil</option>
+            <option value="2">Estados Unidos</option>
+            <option value="3">México</option>
+            <option value="4">China</option>
+          </select>
+        </div>
+        <div
+          class="register-form__group register-form__group--full register-form__group--checkbox"
+        >
+          <input type="checkbox" id="termos" name="termos" required />
+          <label for="termos"
+            >Li e concordo com os Termos de Uso e Política de
+            Privacidade.</label
+          >
+        </div>
+        <button type="submit" class="btn register-form__group--full">
+          Completar Pedido
+          <i class="fa-solid fa-lock"></i>
+        </button>
+      </form>
+    </main>
+  </body>
+</html>
