@@ -9,30 +9,25 @@
 body {
   background-color: #f4f8fb;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
 }
 
-/*!@note confiugrações main e logo*/
-/** Configuração main */
-
-main {
-  height: 100%;
-  width: 700px;
-  background-color: white;
-  padding-left: 20px;
-  padding-right: 20px;
-}
-
-form {
+/*!@note confiugrações Header*/
+header {
   display: flex;
-  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 80px;
+  background-color: #fff;
+  border-bottom: 0.25px solid #d4d2d2;
 }
 
 /** Configuração logo */
-.main__login {
-  height: 80px;
-  width: 100%;
+.site__logo {
+  width: 35%;
   display: flex;
   align-items: center;
   gap: 7px;
@@ -43,18 +38,54 @@ form {
   font-size: 30px;
 }
 
-.main__login--name {
+.site__logo--name {
   font-size: 20px;
   font-weight: bold;
 }
 
+/** Configuração menu header */
+.header__menu {
+  display: flex;
+  justify-content: space-between;
+  width: 35%;
+  font-size: 18px;
+}
+
+.header__menu-item {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 30px;
+  padding-right: 30px;
+  color: grey;
+}
+
+.header__menu-start {
+  border: 1px solid grey;
+  border-radius: 10px;
+}
+
+/*!@note confiugrações main*/
+/** Configuração main */
+
+main {
+  padding: 20px;
+  height: 100%;
+  width: 700px;
+  background-color: white;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+/*!@note Configurações gerais do formulário */
 .main__login--title {
   font-size: 25px;
   font-weight: bolder;
   margin-bottom: 15px;
 }
 
-/*!@note Configurações gerais do formulário */
 .register--form {
   width: 100%;
   display: grid;
@@ -74,11 +105,16 @@ form {
 }
 
 input,
-.register-form__select {
+.register-form__select, 
+textarea {
   height: 50px;
   border-radius: 10px;
   padding-left: 10px;
   border: 2px solid #e6e7e9;
+}
+
+textarea {
+  width: 100%;
 }
 
 label {
@@ -93,7 +129,8 @@ label {
 }
 
 .register-form__input:focus,
-.register-form__select:focus {
+.register-form__select:focus,
+textarea:focus {
   outline: none;
   border-color: #07f;
 }
@@ -154,4 +191,63 @@ button {
 button:hover {
   background-color: #031129;
   transition-duration: 500ms;
+}
+
+/*!@note Configurações footer */
+footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  background-color: #e4e7ec;
+  border-top: 0.25px solid #e1e4e9;
+  height: 100px;
+}
+
+.footer-logo {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+}
+
+.footer-direitos {
+  font-size: 12px;
+  color: grey;
+}
+
+.footer__menu {
+  display: flex;
+  gap: 40px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.footer__menu-item {
+  color: #000;
+}
+
+.footer__security {
+  height: 60px;
+  width: 260px;
+  background-color: #f3f3f3;
+  border: 1px solid #e1e4e9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  border-radius: 10px;
+}
+
+.footer-lock {
+  color: #587b13;
+  font-size: 20px;
+}
+
+.security__info-top {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.security__info-bottom {
+  font-size: 15px;
 }

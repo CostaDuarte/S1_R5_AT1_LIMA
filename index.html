@@ -15,17 +15,32 @@
     />
   </head>
   <body>
-    <main>
-      <div class="main__login">
+    <!--!@note Header -->
+    <header>
+      <div class="site__logo">
         <i class="fa-solid fa-hexagon"></i>
-        <p class="main__login--name">SaaSify</p>
+        <p class="site__logo--name">SaaSify</p>
       </div>
+      <ul class="header__menu">
+        <li><a href="" class="header__menu-item">Serviços</a></li>
+        <li><a href="" class="header__menu-item">Estudo de Casos</a></li>
+        <li><a href="" class="header__menu-item">Sobre</a></li>
+        <li><a href="" class="header__menu-item">Recursos</a></li>
+        <li>
+          <a href="" class="header__menu-item header__menu-start">Iniciar</a>
+        </li>
+      </ul>
+      <div class=""></div>
+    </header>
+
+    <!--!@note Main -->
+    <main>
       <p class="main__login--title">Crie sua conta e finalize a compra</p>
-      <p class="main__login--form register-form__group--full">
-        1. Informações da conta
-      </p>
 
       <form class="register--form" action="/Compra" method="POST">
+        <p class="main__login--form register-form__group--full">
+          1. Informações da conta
+        </p>
         <div class="register-form__group">
           <label for="nome" class="register-form__label">Nome Completo</label>
           <input
@@ -169,6 +184,16 @@
             <option value="4">China</option>
           </select>
         </div>
+        <div class="regiter-form__group register-form__group--full">
+          <label for="observacoes">Observações</label>
+          <textarea
+            name="observacoes"
+            id="observacoes"
+            rows="1"
+            class="register-form__textarea"
+            placeholder="Digite suas observações"
+          ></textarea>
+        </div>
         <div
           class="register-form__group register-form__group--full register-form__group--checkbox"
         >
@@ -184,5 +209,31 @@
         </button>
       </form>
     </main>
+
+    <!--!@note footer -->
+    <footer>
+      <div class="footer-logo">
+        <div class="site__logo">
+          <i class="fa-solid fa-hexagon"></i>
+          <p class="site__logo--name">SaaSify</p>
+        </div>
+        <p class="footer-direitos">
+          © 2025 SaaSify Inc. Todos os direitos reservados
+        </p>
+      </div>
+      <div class="footer__menu">
+        <li><a href="" class="footer__menu-item">Termos de Uso</a></li>
+        <li><a href="" class="footer__menu-item">Política de Privacidade</a></li>
+        <li><a href="" class="footer__menu-item">Segurança</a></li>
+        <li><a href="" class="footer__menu-item">Ajuda e Suporte</a></li>
+      </div>
+      <div class="footer__security">
+        <i class="fa-solid fa-lock footer-lock"></i>
+        <div class="footer__security-info">
+          <p class="security__info-top">Pagamento 100% Seguro</p>
+          <p class="security__info-bottom">SSL 256-OIT</p>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
